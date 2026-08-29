@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-08-29T12:06:34.020833",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.96,
+    "reviewer_id": "reviewer_alice",
+    "decision": "approve"
+  },
+  {
+    "timestamp": "2026-08-29T12:06:34.038269",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.96,
+    "reviewer_id": "reviewer_bob",
+    "decision": "reject"
+  },
+  {
+    "timestamp": "2026-08-29T12:06:34.055264",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit_25M",
+    "confidence": 0.96,
+    "reviewer_id": "reviewer_charlie",
+    "decision": "edit"
+  }
+]
